@@ -1,0 +1,35 @@
+{
+  "liveServer.settings.root": "/",
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.https": false,
+  "liveServer.settings.host": "127.0.0.1",
+  "liveServer.settings.AdvanceCustomBrowserCmdLine": "",
+  "liveServer.settings.NoneBlockingPoolSize": 4,
+  "liveServer.settings.browser": "Chrome",
+  "liveServer.settings.ignoreFiles": [
+    ".git/**",
+    "node_modules/**",
+    "**/*.map"
+  ],
+  "liveServer.settings.donotShowInfoMsg": false,
+  "[html]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": false
+  },
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/.git": true
+  }
+}
