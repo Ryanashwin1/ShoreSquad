@@ -2,6 +2,16 @@
    SHORESQUAD - CSS STYLESHEET
    =========================== */
 
+/* METRIC UNITS STANDARD:
+   - Spacing & sizes: rem (relative em units, base: 16px)
+   - Border radius: pixels (px) - web standard
+   - Shadows: pixels (px) with rgba colors
+   - All dimensions scale proportionally with user font settings
+   - Temperature units: Celsius (°C) in content
+   - Distance units: kilometers (km) or meters (m) in content
+   - Speed units: km/h in content
+ */
+
 /* Color Palette */
 :root {
     /* Primary Colors - Ocean & Eco-focused */

@@ -1,6 +1,13 @@
 /**
  * ShoreSquad - Main Application JavaScript
  * Handles interactivity, performance optimization, and user engagement
+ * 
+ * METRIC UNITS STANDARD:
+ * - All measurements: pixels (px), rem units, meters (m), kilometers (km)
+ * - Temperature: Celsius (°C)
+ * - Distance: kilometers (km) or meters (m)
+ * - Speed: kilometers per hour (km/h)
+ * - Coordinates: decimal degrees (latitude/longitude)
  */
 
 // ===========================
@@ -258,11 +265,13 @@ function initializeWeatherIntegration() {
 
 /**
  * Update weather display with real data
+ * Expected weatherData fields: temp (°C), humidity (%), wind_speed (km/h), uv_index, etc.
  */
 function updateWeatherDisplay(weatherData) {
     const weatherGrid = document.getElementById('weatherGrid');
     // Implementation would parse weatherData and update DOM
-    console.log('Weather data ready for integration:', weatherData);
+    // Note: All temperatures must be in Celsius, speeds in km/h, distances in km/m
+    console.log('Weather data ready for integration (metric units):', weatherData);
 }
 
 // ===========================
