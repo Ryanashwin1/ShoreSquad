@@ -244,15 +244,55 @@ section h2 {
 .map-container {
     background-color: var(--white);
     border-radius: var(--radius-lg);
-    padding: var(--spacing-xxl);
+    overflow: hidden;
     box-shadow: var(--shadow-md);
-    text-align: center;
-    min-height: 400px;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: var(--font-size-xl);
-    color: var(--gray-medium);
+    flex-direction: column;
+}
+
+.map-container iframe {
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    display: block;
+}
+
+.map-info {
+    padding: var(--spacing-lg);
+    background-color: var(--water-light);
+}
+
+.cleanup-badge {
+    background-color: var(--white);
+    border-left: 4px solid var(--primary-coral);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.badge-label {
+    display: inline-block;
+    background-color: var(--primary-coral);
+    color: var(--white);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.cleanup-badge h3 {
+    color: var(--primary-teal);
+    margin-bottom: var(--spacing-sm);
+    font-size: var(--font-size-lg);
+}
+
+.cleanup-badge p {
+    color: var(--dark-text);
+    margin-bottom: var(--spacing-xs);
+    font-size: 0.95rem;
+}
+
+.cleanup-badge p strong {
+    color: var(--primary-teal);
 }
 
 .placeholder {
@@ -528,6 +568,14 @@ a:focus-visible {
 
     main {
         padding: 0 var(--spacing-md);
+    }
+
+    .map-container iframe {
+        height: 350px;
+    }
+
+    .cleanup-badge {
+        padding: var(--spacing-md);
     }
 }
 
